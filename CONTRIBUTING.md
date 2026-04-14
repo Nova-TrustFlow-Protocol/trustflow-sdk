@@ -1,0 +1,2 @@
+# Contributing to TrustFlow SDK
+Contributions are welcome. Please ensure all new methods include JSDoc comments and corresponding unit tests in the `/tests` directory. Run `npm run lint` before opening a Pull Request.
